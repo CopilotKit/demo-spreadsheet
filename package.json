@@ -21,7 +21,7 @@
     "@langchain/openai": "^0.3.14",
     "@syncfusion/ej2-react-spreadsheet": "^29.1.39",
     "langchain": "^0.3.6",
-    "next": "15.0.3",
+    "next": "15.5.28",
     "openai": "^4.96.2",
     "react": "^18",
     "react-dom": "^18",
@@ -34,7 +34,7 @@
     "@types/react-dom": "^18",
     "autoprefixer": "^10.4.20",
     "eslint": "^9",
-    "eslint-config-next": "15.0.3",
+    "eslint-config-next": "15.5.28",
     "postcss": "^8",
     "tailwindcss": "^3.4.16",
     "typescript": "^5"
